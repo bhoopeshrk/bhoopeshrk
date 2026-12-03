@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <a href="https://github.com/bhoopeshrk">
-  <img src="https://typewriter-bhoopeshrk.vercel.app/typewriter/?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Android+App+Developer;React+%7C+Python+%7C+Java;Freelancer+%7C+Open+to+Opportunities;Building+things+that+matter+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://typewriter-bhoopeshrk.vercel.app/typewriter/?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+Engineer;Python+%7C+React+%7C+Node.js;Observability+%26+Real-Time+Data;Semiconductor+Test+Analytics;Open+to+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -31,22 +31,51 @@
 ```python
 class Bhoopesh:
     name        = "Bhoopesh R K"
-    role        = "Software Engineer · Freelancer"
+    role        = "Software Engineer · Full-Stack & Data Infrastructure"
     location    = "Erode, Tamil Nadu, India 🇮🇳"
     education   = "B.E., Electronics & Communication — Nandha Engineering College"
-    focus       = ["Full-Stack Web Development", "Android Development"]
-    currently   = "Open to freelance & collaborative projects"
+    experience  = "2+ years · Semiconductor & Real-Time Data Systems"
+    focus       = ["Full-Stack Web", "Observability", "Test Data Analytics"]
+    stack       = ["Python", "React", "Node.js", "Grafana", "Loki", "Prometheus"]
+    currently   = "Open to full-time roles & select freelance projects"
     fun_fact    = "I debug faster with coffee ☕ and music 🎧"
 
     def say_hello(self):
         print("Thanks for visiting! Let's build something great together 🚀")
 ```
 
-- 🔭 Currently working on **full-stack web apps and Android projects** as a freelancer
+- 🔭 Built **real-time data infrastructure** and **observability** for semiconductor test operations at Recynergy Technology
+- 📈 Improved system performance by **35%**, cut unplanned downtime by **70%**, and saved **100+ engineer-hours** through automation
+- 🧪 Built **6+ Python tools** for parsing and analyzing **STDF / KDF / EDF** semiconductor test data
 - 🌱 Exploring **Next.js, React Native, and system design** patterns
-- 🤝 Open to **short & long-term freelance engagements** and open-source collaborations
-- 💬 Ask me about **React, Python, Android, or anything web/mobile**
+- 🤝 Open to **full-time opportunities** and open-source collaborations
+- 💬 Ask me about **Python, React, Node.js, observability, or semiconductor test data**
 - ⚡ Fun fact: ECE grad who fell in love with software — and never looked back
+
+<div align="center">
+
+| ⚡ 2+ Years | 📈 35% Faster | 🛡️ 70% Less Downtime | ⏱️ 100+ Hours Saved |
+|:---:|:---:|:---:|:---:|
+| Software Engineering | System Performance | Unplanned Outages | Through Automation |
+
+</div>
+
+---
+
+## 💼 Experience
+
+### Software Engineer
+**Recynergy Technology India Pvt. Ltd.** · Chennai, India
+`Nov 2023 – May 2026`
+
+- Designed and developed scalable software applications, improving system performance by **35%** and reducing unplanned downtime by **70%**
+- Owned **Advantest Cloud Solutions – Real-Time Data Infrastructure (ACS-RTDI)**, sustaining **99% uptime** through automated scripts, alert configuration, and 24/7 hot-line support for semiconductor test data operations
+- Implemented centralized observability with **Grafana, Loki, and Prometheus** across **12 production servers**, significantly reducing incident response time
+- Built **6+ Python tools** for parsing and analyzing STDF, KDF, and EDF test data formats, cutting processing and reporting time by **65–80%**
+- Enhanced the **Swiftest Watchdog** monitoring system, increasing uptime coverage by **50%** and reducing false alarms by **70%**
+- Developed and deployed the **QC-Checklist** full-stack web app, improving setup efficiency and QA compliance for test engineers
+- Automated repetitive workflows with Shell and Batch scripts, saving **100+ engineer-hours**; built a Python test-flow converter for Chroma testers and contributed to PDF Exensio Test Ops and the DEX server
+- Led **15+ code reviews** (code quality **+80%**), resolved **20+ production issues** (**40%** faster resolution), mentored **6 interns/juniors**, and delivered **100% on-time releases**
 
 ---
 
@@ -54,39 +83,51 @@ class Bhoopesh:
 
 <div align="center">
 
+### 💻 Languages
+![Python](https://shields-bhoopeshrk.vercel.app/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://shields-bhoopeshrk.vercel.app/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://shields-bhoopeshrk.vercel.app/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://shields-bhoopeshrk.vercel.app/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://shields-bhoopeshrk.vercel.app/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![C](https://shields-bhoopeshrk.vercel.app/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://shields-bhoopeshrk.vercel.app/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PHP](https://shields-bhoopeshrk.vercel.app/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Bash](https://shields-bhoopeshrk.vercel.app/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
 ### 🌐 Frontend & Web
 ![React](https://shields-bhoopeshrk.vercel.app/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://shields-bhoopeshrk.vercel.app/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![JavaScript](https://shields-bhoopeshrk.vercel.app/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://shields-bhoopeshrk.vercel.app/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://shields-bhoopeshrk.vercel.app/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://shields-bhoopeshrk.vercel.app/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![TailwindCSS](https://shields-bhoopeshrk.vercel.app/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://shields-bhoopeshrk.vercel.app/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### ⚙️ Backend & APIs
-![Python](https://shields-bhoopeshrk.vercel.app/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Node.js](https://shields-bhoopeshrk.vercel.app/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://shields-bhoopeshrk.vercel.app/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Express](https://shields-bhoopeshrk.vercel.app/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Flask](https://shields-bhoopeshrk.vercel.app/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Django](https://shields-bhoopeshrk.vercel.app/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![REST API](https://shields-bhoopeshrk.vercel.app/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### 📱 Mobile Development
-![Android](https://shields-bhoopeshrk.vercel.app/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Java](https://shields-bhoopeshrk.vercel.app/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![React Native](https://shields-bhoopeshrk.vercel.app/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-### 🗄️ Databases & Cloud
+### 🗄️ Databases
 ![MySQL](https://shields-bhoopeshrk.vercel.app/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://shields-bhoopeshrk.vercel.app/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Firebase](https://shields-bhoopeshrk.vercel.app/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
-![Vercel](https://shields-bhoopeshrk.vercel.app/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![PostgreSQL](https://shields-bhoopeshrk.vercel.app/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 🧰 Tools & Workflow
+### 📊 Observability & Data
+![Grafana](https://shields-bhoopeshrk.vercel.app/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Loki](https://shields-bhoopeshrk.vercel.app/badge/Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Prometheus](https://shields-bhoopeshrk.vercel.app/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![STDF / KDF / EDF](https://shields-bhoopeshrk.vercel.app/badge/STDF_%2F_KDF_%2F_EDF-0f2027?style=for-the-badge&logo=databricks&logoColor=white)
+
+### 🧰 Tools & Platforms
 ![Git](https://shields-bhoopeshrk.vercel.app/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://shields-bhoopeshrk.vercel.app/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://shields-bhoopeshrk.vercel.app/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://shields-bhoopeshrk.vercel.app/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Android Studio](https://shields-bhoopeshrk.vercel.app/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Postman](https://shields-bhoopeshrk.vercel.app/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://shields-bhoopeshrk.vercel.app/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Vercel](https://shields-bhoopeshrk.vercel.app/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Netlify](https://shields-bhoopeshrk.vercel.app/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Render](https://shields-bhoopeshrk.vercel.app/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 
 </div>
 
@@ -96,16 +137,36 @@ class Bhoopesh:
 
 <div align="center">
 
-| 🏷️ Project | 📝 Description | 🛠️ Stack | 🔗 |
-|:----------|:--------------|:---------|:--|
-| 🌐 **Portfolio** | Personal site with projects, skills & blog — deployed on Vercel | React, Next.js, TailwindCSS | [Live ↗](https://bhoopeshrk.vercel.app) |
-| 📱 **Android App** | *(Add Android project)* | Java, Android SDK, Firebase | [Repo ↗](#) |
-| 🛠️ **Full-Stack App** | *(Add web project)* | React, Python, REST API | [Repo ↗](#) |
-| 🤖 **Automation Script** | *(Add a Python/tool project)* | Python | [Repo ↗](#) |
+| 🏷️ Project | 📝 Highlights | 🛠️ Stack |
+|:----------|:--------------|:---------|
+| ✅ **QC-Checklist** | Full-stack quality-control app that standardizes setup & compliance verification for semiconductor test engineers — deployed and actively used in production | React, Node.js, Express |
+| 🧪 **Test Data Parser Suites** | 6+ modular suites for parsing and analyzing STDF / KDF / EDF files — reporting time cut by up to **80%** | Python, STDF / KDF / EDF |
+| 📊 **Observability Dashboard** | Centralized real-time monitoring for **12 servers** with custom alert rules, Loki log aggregation, and live dashboards | Grafana, Loki, Prometheus |
+| ⚙️ **Chroma Test Flow Converter** | Automated the manual test-suite conversion workflow for the Chroma ATE platform | Python |
+| 🐕 **Swiftest Watchdog** | Automated monitoring and alerting for the Swiftest test-data conversion tool | Shell scripting |
+| ☁️ **ACS-RTDI** | Automated test-data conversion and monitoring across 12 servers with 24/7 support | Python, Shell scripting |
 
 </div>
 
-> 📌 Check pinned repositories below for full project details, or visit **[bhoopeshrk.vercel.app](https://bhoopeshrk.vercel.app)** for case studies and demos.
+> 📌 More case studies and demos at **[bhoopeshrk.vercel.app](https://bhoopeshrk.vercel.app)**.
+
+---
+
+## 🔬 Domain Expertise
+
+- **Semiconductor industry** — manufacturing flows, test operations, and production support
+- **ATE (Automated Test Equipment)** systems and test-data analytics
+- **STDF / KDF / EDF** formats — parsing, analysis, and automated reporting
+- Real-time data infrastructure, **observability**, and incident response
+- Orchestrating **AI agents** to improve project deliverables
+
+---
+
+## 🎓 Education
+
+**B.E. — Electronics & Communication Engineering**
+Nandha Engineering College (Autonomous) · Anna University Affiliated — Erode, Tamil Nadu
+`2019 – 2023`
 
 ---
 
@@ -140,30 +201,31 @@ class Bhoopesh:
 
 ---
 
-## 💼 How I Work
+## 🧭 How I Build
 
 ```
-🔍  Discovery    →  Understand your goals, users, and constraints
+🔍  Discovery    →  Understand the goals, users, and constraints
 📐  Planning     →  Define scope, milestones, and deliverables
 🛠️  Build        →  Iterative development with regular demos
 ✅  Deliver      →  Clean code, documentation, and handoff
-🔄  Support      →  Available for follow-up and revisions
+🔄  Support      →  Follow-up, monitoring, and revisions
 ```
 
-- **Responsive by default** — every UI works across devices
-- **Clean, documented code** — readable and maintainable
-- **Regular check-ins** — no radio silence; you're always in the loop
-- **Fast turnarounds** — deadlines are commitments, not suggestions
+- **Production-minded** — built for uptime, observability, and maintainability
+- **Automation first** — tooling that removes manual toil (100+ hours saved)
+- **Team multiplier** — 15+ code reviews and 6 engineers mentored
+- **On time, every time** — 100% on-time release record
+- **Clean, documented code** — readable today, maintainable tomorrow
 
 ---
 
-## 📬 Let's Work Together
+## 📬 Let's Connect
 
 <div align="center">
 
-I'm available for **freelance projects** — web apps, Android apps, APIs, or full products from scratch.
+I'm open to **full-time software engineering roles** and **select freelance projects** — full-stack web, real-time data systems, observability, and developer tooling.
 
-Have an idea? Let's talk.
+Have something in mind? Let's talk.
 
 [![Email Me](https://shields-bhoopeshrk.vercel.app/badge/📧_Email_Me-bhoopeshrk@zohomail.in-E61B23?style=for-the-badge)](mailto:bhoopeshrk@zohomail.in)
 [![Connect on LinkedIn](https://shields-bhoopeshrk.vercel.app/badge/💼_Connect_on-LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/bhoopeshrk)
